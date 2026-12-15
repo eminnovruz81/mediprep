@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anatomiya Atlası - Orqanlar və Damarlar | MediPrep</title>
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#eef2f7;color:#111}
+header{background:linear-gradient(135deg,#0f3d5e,#0a7aa8);color:#fff;padding:20px;text-align:center}
+header a{color:#fff;font-weight:800;text-decoration:none;background:rgba(255,255,255,.2);padding:8px 14px;border-radius:999px}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tab{padding:10px 14px;border-radius:999px;border:2px solid #0f3d5e;background:#fff;cursor:pointer;font-weight:800}.tab.active{background:#0f3d5e;color:#fff}
+.layer{display:none}.layer.active{display:block}
+.hot{display:inline-block;margin:6px;padding:11px 13px;border-radius:12px;background:#eef6ff;border:2px solid #cfe3ff;cursor:pointer;font-weight:800}
+.hot small{display:block;font-weight:500;color:#444}
+#detail{background:#fff7e6;border:2px solid #ffe2a8;border-radius:12px;padding:14px;min-height:70px}
+img{width:100%;border-radius:14px;border:2px solid #e2e8f0}
+.legend b{color:#d00}.legend i{color:#06c;font-style:normal;font-weight:800}
+</style></head>
+<body>
+<header><a href="index.html">← Əsas səhifəyə qayıt</a><h1>Anatomiya Atlası</h1><p>Orqanlar və Damarlar • Tam bədən • Başdan ayağa</p></header>
+<div class="wrap">
+<div class="card">
+<div class="tabs">
+<button class="tab active" onclick="show('deri',this)">1. Dəri</button>
+<button class="tab" onclick="show('ezele',this)">2. Əzələ</button>
+<button class="tab active" onclick="show('organ',this)">3. Orqanlar + Damarlar</button>
+<button class="tab" onclick="show('sumuk',this)">4. Sümük</button>
+</div>
+<div id="deri" class="layer"><h2>Cutis — Dəri</h2><p>Bədənin ən böyük orqanı. Epidermis, dermis, hipodermis.</p></div>
+<div id="ezele" class="layer"><h2>Musculus — Əzələ</h2><p>Hərəkət, duruş, istilik.</p>
+<span class="hot" onclick="det('Musculus deltoideus — Deltoid','Çiyin abdüksiyası. İM inyeksiya yeri.')">M. deltoideus<small>Deltoid</small></span>
+<span class="hot" onclick="det('Musculus quadriceps — Quadriceps','Diz ekstensiyası.')">M. quadriceps<small>Quadriceps</small></span></div>
+<div id="organ" class="layer active">
+<h2>Orqanlar + Damarlar</h2>
+<p class="legend"><b>Qırmızı = Arteriya</b> (oksigenli qan) • <i>Mavi = Vena</i> (oksigensiz qan)</p>
+<img src="organ_damar_small.jpg" alt="Orqanlar və damarlar - tam bədən">
+<p>Şəklin altında hotspot-lara bas — hər orqan və damarın adı, funksiyası çıxacaq.</p>
+<h3>Orqanlar</h3>
+<span class="hot" onclick="det('Cerebrum — Beyin','İdrak, yaddaş, hərəkət mərkəzi.')">Cerebrum<small>Beyin</small></span>
+<span class="hot" onclick="det('Cor — Kalp','Qanı bütün bədənə pompalayır. 4 kameralı.')">Cor<small>Kalp</small></span>
+<span class="hot" onclick="det('Pulmo — Akciğer','Qaz mübadiləsi: O2 alınır, CO2 verilir.')">Pulmo<small>Akciğer</small></span>
+<span class="hot" onclick="det('Hepar — Karaciğer','Detoks, öd, qlikogen deposu.')">Hepar<small>Karaciğer</small></span>
+<span class="hot" onclick="det('Gaster — Mide','Qidanın həzmi.')">Gaster<small>Mide</small></span>
+<span class="hot" onclick="det('Ren — Böbrek','Qanın süzülməsi, sidik.')">Ren<small>Böbrek</small></span>
+<span class="hot" onclick="det('Intestinum — Bağırsak','Qida maddələrinin sorulması.')">Intestinum<small>Bağırsak</small></span>
+<h3>Damarlar</h3>
+<span class="hot" onclick="det('Aorta — Aort','Ən böyük arteriya. Sol mədəcikdən çıxır.')">Aorta<small>Aort</small></span>
+<span class="hot" onclick="det('Arteria carotis — Karotis','Beyni qidalandırır. Nəbz burdan hiss olunur.')">A. carotis<small>Karotis</small></span>
+<span class="hot" onclick="det('Vena jugularis — Boyun venası','Beyindən qanı ürəyə qaytarır.')">V. jugularis<small>Boyun venası</small></span>
+<span class="hot" onclick="det('Arteria femoralis — Uyluk arteriyası','Ayağın əsas arteriyası.')">A. femoralis<small>Uyluk arteriyası</small></span>
+<span class="hot" onclick="det('Vena saphena magna — Safen venası','Ayağın ən uzun səthi venası. Varikozda tutulur.')">V. saphena magna<small>Safen venası</small></span>
+<span class="hot" onclick="det('Arteria poplitea — Diz arkası arteriyası','Diz arxasında, popliteal fossada.')">A. poplitea<small>Diz arkası</small></span>
+</div>
+<div id="sumuk" class="layer"><h2>Os — Sümük</h2><p>Dəstək, qoruma, qan hüceyrə istehsalı.</p>
+<span class="hot" onclick="det('Cranium — Kafatası','Beyni qoruyur.')">Cranium<small>Kafatası</small></span>
+<span class="hot" onclick="det('Femur — Uyluk sümüyü','Ən uzun və güclü sümük.')">Femur<small>Uyluk sümüyü</small></span></div>
+<div id="detail"><b>Bir hissəyə bas</b> — burada Latın + Türk adı, funksiya və klinik qeyd çıxacaq.</div>
+</div>
+<div class="card"><h2>Vizual Quiz — Orqanlar və Damarlar</h2><p><b>Qanı bütün bədənə pompalayan orqan hansıdır?</b></p><button class="hot" onclick="this.style.background='#d9f7dd';document.getElementById('qr').innerHTML='✅ Düzgün!'">Cor — Kalp</button><button class="hot" onclick="this.style.background='#ffd9d9'">Hepar — Karaciğer</button><button class="hot" onclick="this.style.background='#ffd9d9'">Pulmo — Akciğer</button><p id="qr"></p><p><a href="index.html">← Testlərə qayıt</a></p></div>
+</div>
+<script>
+function show(id,btn){document.querySelectorAll('.layer').forEach(e=>e.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tab').forEach(e=>e.classList.remove('active'));btn.classList.add('active')}
+function det(t,d){document.getElementById('detail').innerHTML='<b>'+t+'</b><br>'+d}
+</script></body></html>
